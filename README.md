@@ -1,36 +1,31 @@
-## Hello There! Welcome To My Profile 👋
+<p>
+  <a href="https://github.com/shasangkawimba">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=shasangkawimba&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119872442%3Fu%3D7cbf8179c215fda137a70805367585e0353a52af%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=shasangkawimba&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119872442%3Fu%3D7cbf8179c215fda137a70805367585e0353a52af%26v%3D4&amp;mode=light" alt="shasangkawimba — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-![Shasangkawimba](img/github-header-banner-2.png)
+<p>
+  <a href="https://github.com/shasangkawimba"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shasangkawimba&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shasangkawimba&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@shasangkawimba" height="32"></picture></a>
+  <a href="https://github.com/Shasangkawimba/Job-Queue"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shasangkawimba&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Job-Queue&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shasangkawimba&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Job-Queue&amp;mode=light" alt="Job-Queue" height="32"></picture></a>
+  <a href="https://github.com/shasangkawimba?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shasangkawimba&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shasangkawimba&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<!--
-**Shasangkawimba/Shasangkawimba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shasangkawimba&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shasangkawimba&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-Here are some ideas to get you started:
+<p>
+  <a href="https://github.com/Shasangkawimba/Job-Queue"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shasangkawimba&amp;skin=blueprint-cad&amp;i=0&amp;r=Job-Queue&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shasangkawimba&amp;skin=blueprint-cad&amp;i=0&amp;r=Job-Queue&amp;mode=light" alt="Job-Queue" width="49%"></picture></a>&nbsp;<a href="https://github.com/Shasangkawimba/PasarAntar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shasangkawimba&amp;skin=blueprint-cad&amp;i=1&amp;r=PasarAntar&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shasangkawimba&amp;skin=blueprint-cad&amp;i=1&amp;r=PasarAntar&amp;mode=light" alt="Pasar Antar" width="49%"></picture></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <a href="https://github.com/Shasangkawimba/Vitara"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shasangkawimba&amp;skin=blueprint-cad&amp;i=2&amp;r=Vitara&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shasangkawimba&amp;skin=blueprint-cad&amp;i=2&amp;r=Vitara&amp;mode=light" alt="Vitara" width="49%"></picture></a>&nbsp;<a href="https://github.com/Shasangkawimba/StikIn"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shasangkawimba&amp;skin=blueprint-cad&amp;i=3&amp;r=StikIn&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shasangkawimba&amp;skin=blueprint-cad&amp;i=3&amp;r=StikIn&amp;mode=light" alt="StikIn" width="49%"></picture></a>
+</p>
 
-#### 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/b3lvarchi3) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Belvarchie) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:archie220206@gmail.com) 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shasangkawimba&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shasangkawimba&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-#### 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-
-### 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shasangkawimba&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Shasangkawimba&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shasangkawimba&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=Shasangkawimba&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<img src="https://raw.githubusercontent.com/Shasangkawimba/Shasangkawimba/output/snake.svg" alt="Snake animation" />
-
-###
+<p>
+  <a href="https://github.com/shasangkawimba"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=shasangkawimba&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=shasangkawimba&amp;skin=blueprint-cad&amp;mode=light" alt="shasangkawimba's contribution space shooter" width="100%"></picture></a>
+</p>
