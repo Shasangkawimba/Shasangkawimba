@@ -55,7 +55,7 @@ export function render(stats = {}, P = {}, opt = {}) {
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
 .cur{animation:blink 1.1s steps(1) infinite}
 </style>
-<defs><clipPath id="reveal"><rect x="0" y="0" width="500" height="${opt.static ? FH : 0}">${A('<animate attributeName="height" from="0" to="${FH}" dur="2.8s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".3 0 .2 1"/>')}</rect></clipPath></defs>
+<defs><clipPath id="reveal"><rect x="0" y="0" width="500" height="${opt.static ? FH : 0}">${A(`<animate attributeName="height" from="0" to="${FH}" dur="2.8s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".3 0 .2 1"/>`)}</rect></clipPath></defs>
 
 <g class="bg fieldg">${A('<animate attributeName="opacity" from="0" to="1" dur="1.6s" fill="freeze"/>')}<g class="f-all">${P.field || ''}</g>${opt.static ? '' : `<g class="fpk">${P.fpk || ''}</g>`}</g>
 <g transform="translate(0 ${H - FH})"><g clip-path="url(#reveal)">
