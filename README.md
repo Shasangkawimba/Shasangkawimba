@@ -1,0 +1,1 @@
+<a href="https://shasangka.my.id"><img src="assets/hero.svg" alt="Profile card for Belvarchie Arief Putra Shasangkawimba, Backend and Fullstack Developer from Bekasi, Indonesia. Stack: Laravel, Node.js, Next.js, PostgreSQL, Docker. Open for an internship from January to June 2027, on-site or hybrid in Greater Jakarta." width="100%"></a>
